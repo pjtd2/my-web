@@ -32,9 +32,9 @@ header {
 h1 { margin: 0 0 10px; }
 
 main {
-  max-width: 1080px;
-  margin: 0 auto;
-  padding: 20px;
+  max-width: 1080px;/* tamaño maximo de ancho se ajusta automaticamente en pantalals chicas*/
+  margin: 0 auto; /*centra el blaque de los lados */
+  padding: 20px; /*espacio paraque el texto no pegue en los bordes en cuando la pantalla es angosta*/
 }
 
 nav a {
