@@ -59,3 +59,9 @@ footer {
 section {/* agrega espacio entre secciones del main*/
   margin-bottom: 50px;
 }
+
+h2 {
+  color: var(--acento); /*Todos los h2 lescambia el color*/
+  border-bottom: 1px solid var(--barra); /*Aplica la linea de separacion con 1px de alto y su color*/
+  padding-bottom: 4px;/*separa el texto de la linea separadora*/
+}
