@@ -1,0 +1,44 @@
+/* Comentario
+   de varias líneas */
+:root {
+    /*asigna colores en general para no elegir uno x uno*/
+  --fondo: #3d3d3d;
+  --texto: #e5e5e5;
+  --acento: #0080c0;
+  --barra: #000000;
+}
+
+body {
+  background-color: var(--fondo);
+  color: var(--texto);
+  font-family: Arial, sans-serif;
+  margin: 0;
+  line-height: 1.6;
+}
+
+header {
+  /*Flexbox ajusta la posicion en el header direccion cambia vertical
+  o horizoltal,aling para centrarlos,izqquiera o derecha si es
+   horizontal ejemplo*/
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  background-color: var(--fondo);
+  color: var(--texto);
+  padding: 20px;
+  border-bottom: 2px solid var(--barra);/*coloca la linea de separacion en el header por debajo*/
+}
+/* primera sifra margen superior,segunda margen a los lados,ultimo margen por debajo*/
+h1 { margin: 0 0 10px; }
+
+nav a {
+  color: var(--acento);
+  text-decoration: none;/*quita el subrallado*/
+  margin: 0 8px;
+}
+
+nav a:hover {
+  text-decoration: underline;/*aparece el subrallado al pasar por encima*/
+}
+
+
