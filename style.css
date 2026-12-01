@@ -56,3 +56,6 @@ footer {
   padding: 20px;
 }
 
+section {/* agrega espacio entre secciones del main*/
+  margin-bottom: 50px;
+}
